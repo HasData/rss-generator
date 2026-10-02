@@ -2,7 +2,7 @@
 
 # Google News RSS Generator & Exporter
 
-[![HasData_bannner](media/banner.png)](https://hasdata.com/)
+[![HasData_bannner](media/banner.png)](https://hasdata.com/?utm_source=github&utm_medium=syndication&utm_campaign=web-scraping-google-news&utm_content=rss-generator-readme)
 
 This Streamlit app lets you easily generate custom **Google News RSS feed URLs**, preview the feed results, and export them in multiple formats (CSV, JSON, XLSX).
 It is useful for developers, researchers, analysts, and anyone who needs structured news data from Google News.
@@ -71,13 +71,13 @@ The app works well for tracking topics, monitoring specific sites, collecting da
 
 ## Disclaimer
 
-These examples are for **educational purposes** only. Learn more about [the legality of web scraping](https://hasdata.com/blog/is-web-scraping-legal).
+These examples are for **educational purposes** only. Learn more about [the legality of web scraping](https://hasdata.com/blog/is-web-scraping-legal?utm_source=github&utm_medium=syndication&utm_campaign=web-scraping-google-news&utm_content=rss-generator-readme).
 * This tool does **not** bypass Google News; it only builds standard RSS queries.
 * Results depend entirely on what Google News returns.
 
 ## 📎 More Resources
 
-* [Scraping Google News: The 2025 Python Guide](https://hasdata.com/blog/web-scraping-google-news)
-* [Join the community on Discord](https://hasdata.com/join-discord)
+* [Scraping Google News: The 2025 Python Guide](https://hasdata.com/blog/web-scraping-google-news?utm_source=github&utm_medium=syndication&utm_campaign=web-scraping-google-news&utm_content=rss-generator-readme)
+* [Join the community on Discord](https://hasdata.com/join-discord?utm_source=github&utm_medium=syndication&utm_campaign=web-scraping-google-news&utm_content=rss-generator-readme)
 
 * [Star this repo if helpful ⭐](#)
