@@ -2,6 +2,10 @@
 
 # Google News RSS Generator & Exporter
 
+To get Google News results as JSON instead of RSS, use the [Google News API](https://hasdata.com/apis/google-news-api?utm_source=github&utm_medium=syndication&utm_campaign=rss-generator) from HasData.
+
+[Get an API key](https://app.hasdata.com/sign-up?utm_source=github&utm_medium=syndication&utm_campaign=rss-generator) | [API documentation](https://docs.hasdata.com/apis/google-serp/news?utm_source=github&utm_medium=syndication&utm_campaign=rss-generator)
+
 [![HasData_bannner](media/banner.png)](https://hasdata.com/?utm_source=github&utm_medium=syndication&utm_campaign=web-scraping-google-news&utm_content=rss-generator-readme)
 
 This Streamlit app lets you easily generate custom **Google News RSS feed URLs**, preview the feed results, and export them in multiple formats (CSV, JSON, XLSX).
