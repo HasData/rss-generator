@@ -7,6 +7,8 @@
 This Streamlit app lets you easily generate custom **Google News RSS feed URLs**, preview the feed results, and export them in multiple formats (CSV, JSON, XLSX).
 It is useful for developers, researchers, analysts, and anyone who needs structured news data from Google News.
 
+For Google News topics and story clusters as JSON, see the [HasData Google News API](https://hasdata.com/apis/google-news-api?utm_source=github&utm_medium=syndication&utm_campaign=web-scraping-google-news&utm_content=rss-generator-readme-link).
+
 ## 🚀 Features
 
 [![Preview](media/rss.png)](https://rss-generator-and-exporter.streamlit.app/)
