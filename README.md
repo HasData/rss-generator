@@ -43,7 +43,6 @@ pip install streamlit pandas feedparser xlsxwriter
 streamlit run app.py
 ```
 
-Replace `app.py` with your file name if different.
 
 
 ## How It Works
@@ -79,7 +78,7 @@ These examples are for **educational purposes** only. Learn more about [the lega
 
 ## 📎 More Resources
 
-* [Scraping Google News: The 2025 Python Guide](https://hasdata.com/blog/web-scraping-google-news?utm_source=github&utm_medium=syndication&utm_campaign=web-scraping-google-news&utm_content=rss-generator-readme)
+* [How to Build a Google News Scraper in Python](https://hasdata.com/blog/web-scraping-google-news?utm_source=github&utm_medium=syndication&utm_campaign=web-scraping-google-news&utm_content=rss-generator-readme)
 * [Join the community on Discord](https://hasdata.com/join-discord?utm_source=github&utm_medium=syndication&utm_campaign=web-scraping-google-news&utm_content=rss-generator-readme)
 
-* [Star this repo if helpful ⭐](#)
+* [Star this repo if helpful ⭐](https://github.com/HasData/rss-generator)

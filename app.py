@@ -41,9 +41,10 @@ if site_filter:
 if time_filter:
     query_parts.append(time_filter)
 if exclude_word:
-    query_parts.append(exclude_word)
+    # Google News drops a word written with a minus in front of it
+    query_parts += ["-" + w.lstrip("-") for w in exclude_word.split()]
 if exact_phrase:
-    query_parts.append(exact_phrase)
+    query_parts.append('"' + exact_phrase.strip('"') + '"')
 
 query = " ".join(part for part in query_parts if part)
 encoded_query = urllib.parse.quote(query)
